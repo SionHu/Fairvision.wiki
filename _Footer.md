@@ -1,1 +1,1 @@
-testing
+Copyright © 2019 Purdue CAM2 Research Group Crowdsourcing Team. All rights reserved.
