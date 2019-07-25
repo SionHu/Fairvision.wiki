@@ -15,18 +15,25 @@ The new game flow design is divided into 3 new phases:
 1. 3 images will be shown to the player.
 2. Player is asked to show use a pair of question and answer to describe the similarity found among these images.  
 Every time an input is stored in the database, filter served will compare it with all the previous inputs and merge it if similarity index is higher than threshold.   
-3. The instruction gif for this phase is shown below:  
+3. At the end of this phase, we will have a unique question list with a few answers attached. 
+4. The instruction gif for this phase is shown below:  
 <p align="center"><img src="https://drive.google.com/uc?id=1F3PjtzDrlW6O2I45Ecfep_00KlrT1D70" width="700"/></p>
 
 ***Phase01b: Collect Answers:***
 1. The question list with all unique questions will be shown on the phase.
 2. Player is asked to answer questions according to the 4 images shown on the page. 
-3. The instruction gif for this phase i shown below: 
+3. At the end of this phase, we will have a list of unique question with each has different answers attached. 
+4. The instruction gif for this phase i shown below: 
 <p align="center"><img src="https://drive.google.com/uc?id=1yZA9LlqGC1VRa-OJO3mfq9kjHqX5eMxu" width="700"/></p>
 
-***Phase02: Reduce Redundancy***
+***Phase02: Reduce Redundancy:***
 1. This is the only phase that doesn't need to be accomplished by the crowd workers. 
-2. 
+2. The question list with answers from the previous phase will be the input for this phase.   
+Answers for each question will be examined through the filter server and merged into one if they are considered similar. 
+3. The answer for each question that takes the largest proportion will be the final answer for the corresponding question. 
+4. Final question and answer will be converted into one statement by our algorithm. 
+
+***Phase03: Define Biases:***
 
 ## 2019 Spring (Jan - May)
 The original idea of our game flow design can be referred to several gamification research papers. However, the paper that affects our design the most is the [ESP Game](https://en.wikipedia.org/wiki/ESP_game) introduced and described in their published paper [_Labeling Images with a Computer Game_](http://ael.gatech.edu/cs6452f13/files/2013/08/labeling-images.pdf) in 2004.  
@@ -34,7 +41,7 @@ The game flow can be divided into 3 phases:
 - phase01: Collect Attributes
 - phase02: Reduce Redundancy 
 - phase03: Define Biases. 
-
+---
 ***Phase01: Collect Attributes:***  
 1. 4 randomly selected images from the dataset will be shown to the player.   
 Player is asked to input a phrase that describes similarities found in the corresponding images. 
