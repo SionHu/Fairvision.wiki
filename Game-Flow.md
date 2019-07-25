@@ -4,9 +4,13 @@ Each section shows different version of our game flow design in the course of de
 
 ### 2019 Spring Semester (Jan - May)
 The original idea of our game flow design can be referred to several gamification research papers. However, the paper that affects our design the most is the [ESP Game](https://en.wikipedia.org/wiki/ESP_game) introduced and described in their published paper [_Labeling Images with a Computer Game_](http://ael.gatech.edu/cs6452f13/files/2013/08/labeling-images.pdf) in 2004.  
-The game flow can be divided into 3 phases: phase01: Collect Attributes, phase02: Reduce Redundancy, and phase03: Define Biases. 
+The game flow can be divided into 3 phases: 
+- phase01: Collect Attributes
+- phase02: Reduce Redundancy 
+- phase03: Define Biases. 
 
-* Phase01: Collect Attributes:  
+**Phase01: Collect Attributes:**  
+
   
 
 
