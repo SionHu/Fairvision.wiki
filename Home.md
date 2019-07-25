@@ -15,7 +15,7 @@
 
 ## Team Member 
 * 2019 Spring: [**Xiao Hu**](https://github.com/SionHu)(Leader) | [Haobo Wang](https://github.com/waynewhbaaa) | [Gore Kao](https://github.com/Gkao03) | [Pranjali Rasturi](https://github.com/pranjaliraturi) | 
-* 2019 Summer: [**Xiao Hu**](https://github.com/SionHu)(Leader) | [**Haobo Wang**](https://github.com/waynewhbaaa)(Co-leader) | [Somesh Dube](https://github.com/someshdube) | [Anirudh Vegesana](https://github.com/anivegesana) | [Kaiwen Yu](https://github.com/
+* 2019 Summer: [**Xiao Hu**](https://github.com/SionHu)(Leader) | [**Haobo Wang**](https://github.com/waynewhbaaa)(Co-leader) | [Somesh Dube](https://github.com/someshdube) | [Anirudh Vegesana](https://github.com/anivegesana) | [Kaiwen Yu](https://github.com/)
 
 
 
