@@ -15,9 +15,9 @@ Since major changes were made base on results from the previous experiment, the 
 This is the first full-run experiment. phase01a was changed to showing 3 images instead of one. Player was asked to find similarities instead of attributes. Results was improved significantly.  
 The bug in phase03 causing the results to be unexpectedly low (e.g. -90).  
 When reporting to Professor Yin, problems of this experiment emerge to the surface:
-- We couldn't track the merging flow conveniently. 
-- Instruction gifs were played too fast for players to read subtitles. 
-- The mechanism on choosing the question to be merged into was monotonous (the earliest input will be merged by the following ones). 
+1. We couldn't track the merging flow conveniently. 
+2. Instruction gifs were played too fast for players to read subtitles. 
+3. The mechanism on choosing the question to be merged into was monotonous (the earliest input will be merged by the following ones). 
 
 ***Experiment 2.2:*** 
 - Number of participants (counted by the number of HITs released):
