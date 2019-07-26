@@ -2,6 +2,7 @@
 
 ## Introduction
 **CAM2 Crowdsourcing Team** was created on Jan 8th 2019 under the [_Purdue CAM2 Research Group_](http://github.com/PurdueCAM2Project/). The purpose of this team is to explore the utilization of Crowdsourcing to detect and report the biased attributes in single-object image datasets. We have developed a website of Human Intelligence Tasks(HIT) and started collecting crowdsourcing data on Amazon Mechanical Turk(AMT).  
+Potential focuses of this team can be any topics related to human interactions or collecting human crowd data.   
 
 ## Links
 * Website: [Crowdsourcing Production Site](https://cam2-crowdsourcing.herokuapp.com)
