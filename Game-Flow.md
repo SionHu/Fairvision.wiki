@@ -43,9 +43,9 @@ Answers for each question will be examined through the filter server and merged 
 To have a better understanding of the connections between each phase, this section will be mainly talking about the flow of input and output in each phase. The output of each phase is also the input of the next phase (except the final resuult). 
 <p align="center"><img src="https://drive.google.com/uc?id=1I7k0cksjGrRuT-NDrD4xerivG7tsV6vd" width="800"/></p>  
 
-- medium01: As the output of phase01a, the question list should not have any redundancies as designed. Each question should still have answers stored when the question-answer pairs were created in the first place, including the ones from the pairs got merged into them. Therefore, there shouldn't be a lot answers in the phase, and the redundancies in answers are not checked when inputed.    
-- medium02: Only questions from phase01a are shown on phase01b, and many more answers are collected from the crowd players in this phase. Answers are collected and merged together when inputted. 
-- medium03: Each question will have several answers with different weights after merging in phase02. Only the answer that takes the most proportion will be the final answer to the corresponding question. Afterwards, the final Q&A pairs will be turned to a statement list.  
+- **medium01**: As the output of phase01a, the question list should not have any redundancies as designed. Each question should still have answers stored when the question-answer pairs were created in the first place, including the ones from the pairs got merged into them. Therefore, there shouldn't be a lot answers in the phase, and the redundancies in answers are not checked when inputed.    
+- **medium02**: Only questions from phase01a are shown on phase01b, and many more answers are collected from the crowd players in this phase. Answers are collected and merged together when inputted. 
+- **medium03**: Each question will have several answers with different weights after merging in phase02. Only the answer that takes the most proportion will be the final answer to the corresponding question. Afterwards, the final Q&A pairs will be turned to a statement list.  
 - result: After phase03, each statement will have a count. According to our design, the lower the weight, the more biased is the statement. 
 
 ## 2019 Spring (Jan - May)
