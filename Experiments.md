@@ -40,6 +40,6 @@ In total, we hosted 2 experiments within CAM2 team at the monthly celebration pa
 - Attributes from phase01: 66
 - Reduced results from phase02: 51   
 
-The following is a snippet of the [final attribute result sheet](https://drive.google.com/uc?id=14dDOH-ctkR-pt6z62kfnFw6BszAiyFBxgOpv4_1_ask): 
+The following is a snippet of the [final attribute result sheet](https://docs.google.com/spreadsheets/d/14dDOH-ctkR-pt6z62kfnFw6BszAiyFBxgOpv4_1_ask): 
 <p align="center"><img src="https://drive.google.com/uc?id=1102tmWa1MHMVirbJNn66b-0noMTOOhFJ" width="300"/></p>  
 The main problem of this experiment is, players tend not to read the entire list at the phase02: reduce redundancy. 66 attributes were collected from phase01, but they were only reduced to 51 after phase02. Many results we expected to see didn't show up neither. 
