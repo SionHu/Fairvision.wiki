@@ -23,7 +23,7 @@ Every time an input is stored in the database, filter served will compare it wit
 1. The question list with all unique questions will be shown on the phase.
 2. Player is asked to answer questions according to the 4 images shown on the page. 
 3. At the end of this phase, we will have a list of unique question with each has different answers attached. 
-4. The instruction gif for this phase i shown below: 
+4. The instruction gif for this phase is shown below: 
 <p align="center"><img src="https://drive.google.com/uc?id=1yZA9LlqGC1VRa-OJO3mfq9kjHqX5eMxu" width="700"/></p>
 
 ***Phase02: Reduce Redundancy:***
@@ -34,6 +34,20 @@ Answers for each question will be examined through the filter server and merged 
 4. Final question and answer will be converted into one statement by our algorithm. 
 
 ***Phase03: Define Biases:***
+1. The statement list from the previous phase will be shown here.
+2. Player is asked to use common sense to answer the binary question. 
+3. If answer is yes, 0 will be added to the weight of the statement; if no, -1 will be added. 
+4. The instruction gif for this phase is shown below: 
+<p align="center"><img src="https://drive.google.com/uc?id=1ppWDSOS_l_uvRg9dqFkTSLNjYsRHsUjM" width="700"/></p>
+
+**Input-output Flow: **    
+To have a better understanding of the connections between each phase, this section will be mainly talking about the flow of input and output in each phase. The output of each phase is also the input of the next phase (except the final resuult). 
+<p align="center"><img src="https://drive.google.com/uc?id=1I7k0cksjGrRuT-NDrD4xerivG7tsV6vd" width="800"/></p>  
+
+- medium01: As the output of phase01a, the question list should not have any redundancies as designed. Each question should still have answers stored when the question-answer pairs were created in the first place, including the ones from the pairs got merged into them. Therefore, there shouldn't be a lot answers in the phase, and the redundancies in answers are not checked when inputed.    
+- medium02: Only questions from phase01a are shown on phase01b, and many more answers are collected from the crowd players in this phase. Answers are collected and merged together when inputted. 
+- medium03: Each question will have several answers with different weights after merging in phase02. Only the answer that takes the most proportion will be the final answer to the corresponding question. Afterwards, the final Q&A pairs will be turned to a statement list.  
+- result: After phase03, each statement will have a count. According to our design, the lower the weight, the more biased is the statement. 
 
 ## 2019 Spring (Jan - May)
 The original idea of our game flow design can be referred to several gamification research papers. However, the paper that affects our design the most is the [ESP Game](https://en.wikipedia.org/wiki/ESP_game) introduced and described in their published paper [_Labeling Images with a Computer Game_](http://ael.gatech.edu/cs6452f13/files/2013/08/labeling-images.pdf) in 2004.  
