@@ -9,7 +9,7 @@ Since major changes were made base on results from the previous experiment, the 
 - Number of participants (counted by the number of HITs released):
   - phase01a: 5 ($0.15/HIT)
   - phase01b: 5 ($0.15/HIT)
-  - phase03: 15 ($0.15/HIT)
+  - phase03: 15 ($0.05/HIT)
 - Cost: Unknown. (results can be varied. Depend on the acceptance rate of HITs)  
 
 This is the first full-run experiment. phase01a was changed to showing 3 images instead of one. Player was asked to find similarities instead of attributes. Results was improved significantly.  
