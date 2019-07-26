@@ -4,7 +4,12 @@ The latest experiment result should be positioned at the top of this
 
 ## Experiment 2 (_7/1/2019 - 7/5/2019_)
 
+
 ## Experiment 1 (_6/25/2019 - 6/29/2019_)
+Only phase01a was conducted, for testing reason. Results are stored [here](https://drive.google.com/uc?id=115bs65JUsi6nNRp4uYULTEakqKZAsfoy). 
+- Number of participants (counted by the number of HITs released):
+  - Phase01a: 15
+
 
 ## CAM2 Team Experiment (_4/17/2019_)
 In total, we hosted 2 experiments within CAM2 team at the monthly celebration party. However, due to the lack of documentation and low quality, only the second CAM2 Team Experiment is recored here.  
