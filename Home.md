@@ -1,5 +1,5 @@
 # Welcome to the CAM2 Crowdsourcing Team wiki 
-<div align="center><img src="https://github.com/PurdueCAM2Project/Crowdsourcing/blob/master/static/img/title.jpg" width="200"/></div>
+<div align="center"><img src="https://github.com/PurdueCAM2Project/Crowdsourcing/blob/master/static/img/title.jpg" width="200"/></div>
 
 ## Introduction
 **CAM2 Crowdsourcing Team** was created on Jan 8th 2019 under the [_Purdue CAM2 Research Group_](http://github.com/PurdueCAM2Project/) by the first team leader [Xiao Hu](https://github.com/SionHu). The purpose of this team is to explore the utilization of Crowdsourcing to detect and report the biased attributes in single-object image datasets. We have developed a website of Human Intelligence Tasks(HIT) and started collecting crowdsourcing data on Amazon Mechanical Turk(AMT).  
