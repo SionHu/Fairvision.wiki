@@ -1,5 +1,4 @@
 ## Introduction   
-The entire game flow consists of 3 phases: phase01(a&b), phase02, and phase03. Phase01a, phase01b, and phase03 are accomplished by the crowd workers, while phase02 will be done at the back end.  
 Each section shows different version of our game flow design in the course of development. The latest version should always be positioned at the top of this page.   
 
 ## 2019 Summer (May - August)
