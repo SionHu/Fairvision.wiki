@@ -39,7 +39,8 @@ Answers for each question will be examined through the filter server and merged 
 4. The instruction gif for this phase is shown below: 
 <p align="center"><img src="https://drive.google.com/uc?id=1ppWDSOS_l_uvRg9dqFkTSLNjYsRHsUjM" width="700"/></p>
 
-**Input-output Flow: **    
+---  
+***Input-output Flow:***    
 To have a better understanding of the connections between each phase, this section will be mainly talking about the flow of input and output in each phase. The output of each phase is also the input of the next phase (except the final resuult). 
 <p align="center"><img src="https://drive.google.com/uc?id=1I7k0cksjGrRuT-NDrD4xerivG7tsV6vd" width="800"/></p>  
 
