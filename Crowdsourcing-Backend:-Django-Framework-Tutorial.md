@@ -104,17 +104,17 @@ img = models.ImageField(verbose_name='Image', upload_to=get_upload_path, unique=
 ```
 ImageField is the Django image database field type. upload_to is the function call which can find path to upload on Amazon S3 bucket with specific folders name. Validators will help validate the file format and make sure there is no invalid image names that would cause errors while we serve in Views.The image with question and answer database schema is shown below.
 
-![Image Model](./database.png)
+![Image Model](https://drive.google.com/uc?id=1JfSte60yL-2vRxFYuNPHZVh3pd_16Sfz)
 
 In the past project we used several datasets with different objects, but we do not want to delete the old images and re-upload new ones on S3 whenever we change the dataset to experiment. But image name will have the same `image_####` format starting from 1. Therefore we add a `class _UploadLock` which can help extract information with dataset name and object/class name when we upload images on admin site.
 
 This is how it looks on admin site.
 
-![Image Admin](./image_admin.png)
+![Image Admin](https://drive.google.com/uc?id=1N1Jl-w86MtwsqO1oDP8ZCRJLK1DXcnBu)
 
 You can upload multiple images and decide the dataset name (called **Set**) and object name. It might take some time uploading, but after done you can go to Amazon S3 storage and find your file:
 
-![Image S3](./image_S3.png)
+![Image S3](https://drive.google.com/uc?id=18QjSky1jLYe3A_FNv1sU4hKnbqQAoLg0)
 
 However, as mentioned before, if specify
 ```python
